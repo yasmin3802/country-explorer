@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Dark mode is controlled by a "dark" class on <html> */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Colours from the style guide */
+@theme {
+  --color-dark-elements: hsl(209, 23%, 22%);
+  --color-dark-bg: hsl(207, 26%, 17%);
+  --color-ink: hsl(200, 15%, 8%);
+  --color-input: hsl(0, 0%, 42%);
+  --color-light-bg: hsl(0, 0%, 98%);
+  --font-sans: "Nunito Sans", system-ui, sans-serif;
+}
+
+html { color-scheme: light; }
+html.dark { color-scheme: dark; }
+body { @apply bg-light-bg text-ink dark:bg-dark-bg dark:text-white font-sans; }
