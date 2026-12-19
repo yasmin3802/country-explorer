@@ -2,6 +2,8 @@
 
 Browse, search and filter every country in the world, open a country to see its details, and jump between neighbouring countries. Available in light and dark themes. Built with **React, TypeScript and Tailwind CSS**.
 
+**Live demo:** https://country-explorer-yasmin19.vercel.app
+
 | Light theme                                      | Dark theme                                     |
 | ------------------------------------------------ | ---------------------------------------------- |
 | ![Home page in light theme](docs/home-light.png) | ![Home page in dark theme](docs/home-dark.png) |
